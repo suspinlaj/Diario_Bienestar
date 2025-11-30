@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DiarioBienestar.ListaRegistros"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Lista Registros"
+    BackgroundColor="{StaticResource blanquito}"
+    Shell.BackgroundColor="{StaticResource rojito}"
+    Shell.TitleColor="#FDF5E6">
+
+    <Grid>
+        <Image
+            Aspect="AspectFill"
+            Opacity="0.4"
+            Source="fondo.jpg" />
+
+        <CollectionView x:Name="collectionRegistros" Margin="30,20,30,0">
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout ItemSpacing="10" Orientation="Vertical" />
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border
+                        Margin="20,0,40,0"
+                        BackgroundColor="{Binding ColorDeFondo}"
+                        HeightRequest="150"
+                        Stroke="{Binding ColorDeFondo}"
+                        StrokeShape="RoundRectangle 15"
+                        VerticalOptions="Center">
+
+                        <Grid
+                            Padding="10"
+                            ColumnDefinitions="Auto, *, *, *, Auto"
+                            ColumnSpacing="5"
+                            VerticalOptions="Center">
+
+                            <Button
+                                Grid.Column="0"
+                                Margin="30,0,0,0"
+                                BackgroundColor="{StaticResource rojito}"
+                                Clicked="OnEliminarRegistro"
+                                FontFamily="titulos"
+                                HeightRequest="50"
+                                Text="Eliminar"
+                                TextColor="{StaticResource blanquito}"
+                                VerticalOptions="Center"
+                                WidthRequest="100" />
+
+                            <VerticalStackLayout
+                                Grid.Column="1"
+                                Spacing="0"
+                                VerticalOptions="Center">
+                                <Label
+                                    FontSize="25"
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal}"
+                                    Text="Fecha" />
+                                <Label
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal2}"
+                                    Text="{Binding Fecha, StringFormat='{0:dd/MM/yyyy}'}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout
+                                Grid.Column="2"
+                                Spacing="0"
+                                VerticalOptions="Center">
+                                <Label
+                                    FontSize="25"
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal}"
+                                    Text="Nota" />
+                                <Label
+                                    HorizontalTextAlignment="Center"
+                                    MaxLines="4"
+                                    Style="{StaticResource lbResumenSemanal2}"
+                                    Text="{Binding Nota}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout
+                                Grid.Column="3"
+                                Spacing="0"
+                                VerticalOptions="Center">
+                                <Label
+                                    FontSize="25"
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal}"
+                                    Text="Actividad Física" />
+                                <Label
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal2}"
+                                    Text="{Binding NivelActividad}" />
+                            </VerticalStackLayout>
+
+                            <VerticalStackLayout
+                                Grid.Column="4"
+                                Margin="0,0,40,0"
+                                Spacing="0"
+                                VerticalOptions="Center">
+                                <Label
+                                    FontSize="25"
+                                    HorizontalTextAlignment="Center"
+                                    Style="{StaticResource lbResumenSemanal}"
+                                    Text="Energía" />
+                                <Image HeightRequest="50" Source="{Binding Carita}" />
+                            </VerticalStackLayout>
+
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>

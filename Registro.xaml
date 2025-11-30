@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DiarioBienestar.Registro"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="RegistroDiario"
+    BackgroundColor="{StaticResource blanquito}"
+    Shell.BackgroundColor="{StaticResource rojito}"
+    Shell.TitleColor="#FDF5E6">
+
+    <Grid>
+
+        <Image
+            Aspect="AspectFill"
+            Opacity="0.4"
+            Source="fondo.jpg" />
+
+
+        <StackLayout Padding="43,15,25,0" Spacing="10">
+
+            <VerticalStackLayout Padding="0,0,0,20">
+                <Label
+                    FontAttributes="Bold"
+                    FontFamily="letra"
+                    FontSize="30"
+                    Text="Fecha"
+                    TextColor="{StaticResource rojito}" />
+
+                <DatePicker
+                    x:Name="pickerFecha"
+                    BackgroundColor="{StaticResource verdecito}"
+                    DateSelected="OnDateSelected"
+                    Format="dd/MM/yyyy"
+                    TextColor="{StaticResource negrito}" />
+
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="0,0,0,20">
+                <Label
+                    FontAttributes="Bold"
+                    FontFamily="letra"
+                    FontSize="30"
+                    Text="¿Cómo te sientes hoy?"
+                    TextColor="{StaticResource rojito}" />
+
+                <Editor
+                    x:Name="editorNota"
+                    BackgroundColor="{StaticResource amarillito}"
+                    FontAttributes="Bold"
+                    FontFamily="escritura"
+                    FontSize="25"
+                    HeightRequest="100"
+                    HorizontalOptions="Start"
+                    MaxLength="100"
+                    TextChanged="editorNota_TextChanged"
+                    TextColor="{StaticResource negrito}"
+                    WidthRequest="500" />
+
+
+            </VerticalStackLayout>
+
+            <VerticalStackLayout>
+                <Label
+                    FontAttributes="Bold"
+                    FontFamily="letra"
+                    FontSize="30"
+                    Text="Nivel de actividad física"
+                    TextColor="{StaticResource rojito}" />
+
+
+                <Slider
+                    x:Name="activitySlider"
+                    Maximum="10"
+                    MaximumTrackColor="{StaticResource rojito}"
+                    Minimum="0"
+                    MinimumTrackColor="{StaticResource azulito}"
+                    ValueChanged="SliderActividadFisica_ValueChanged" />
+
+
+                <Grid ColumnDefinitions="*,*,*,*,*,*,*,*,*,*,*">
+                    <Label
+                        Grid.Column="0"
+                        Style="{StaticResource lblSlider}"
+                        Text="0" />
+                    <Label
+                        Grid.Column="1"
+                        Style="{StaticResource lblSlider}"
+                        Text="1" />
+                    <Label
+                        Grid.Column="2"
+                        Style="{StaticResource lblSlider}"
+                        Text="2" />
+                    <Label
+                        Grid.Column="3"
+                        Style="{StaticResource lblSlider}"
+                        Text="3" />
+                    <Label
+                        Grid.Column="4"
+                        Style="{StaticResource lblSlider}"
+                        Text="4" />
+                    <Label
+                        Grid.Column="5"
+                        Style="{StaticResource lblSlider}"
+                        Text="5" />
+                    <Label
+                        Grid.Column="6"
+                        Style="{StaticResource lblSlider}"
+                        Text="6" />
+                    <Label
+                        Grid.Column="7"
+                        Style="{StaticResource lblSlider}"
+                        Text="7" />
+                    <Label
+                        Grid.Column="8"
+                        Style="{StaticResource lblSlider}"
+                        Text="8" />
+                    <Label
+                        Grid.Column="9"
+                        Style="{StaticResource lblSlider}"
+                        Text="9" />
+                    <Label
+                        Grid.Column="10"
+                        Style="{StaticResource lblSlider}"
+                        Text="10" />
+                </Grid>
+
+                <ProgressBar
+                    x:Name="progresoSemanal"
+                    BackgroundColor="{StaticResource rojito}"
+                    HeightRequest="20"
+                    Progress="0"
+                    ProgressColor="{StaticResource naranjita}" />
+
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Padding="0,5,0,0">
+                <Label
+                    FontAttributes="Bold"
+                    FontFamily="letra"
+                    FontSize="30"
+                    Text="Nivel de energia"
+                    TextColor="{StaticResource rojito}" />
+
+                <Grid ColumnDefinitions="Auto,Auto,Auto,*">
+
+                    <Button
+                        Grid.Column="0"
+                        Clicked="OnClickedBtnCarita"
+                        Style="{StaticResource btnCaritas}"
+                        Text="+" />
+
+                    <Image
+                        x:Name="imgCarita"
+                        Grid.Column="1"
+                        Margin="40,0,40,0"
+                        Source="carita5.png"
+                        WidthRequest="50" />
+
+                    <Button
+                        Grid.Column="2"
+                        Clicked="OnClickedBtnCarita"
+                        Style="{StaticResource btnCaritas}"
+                        Text="-" />
+
+                    <Button
+                        Grid.Column="3"
+                        BackgroundColor="{StaticResource rojito}"
+                        Clicked="OnClickedGuardar"
+                        CornerRadius="15"
+                        FontAttributes="Bold"
+                        FontFamily="letra"
+                        FontSize="20"
+                        HorizontalOptions="End"
+                        Text="Guardar"
+                        WidthRequest="100" />
+
+                </Grid>
+
+            </VerticalStackLayout>
+
+
+
+        </StackLayout>
+
+    </Grid>
+
+</ContentPage>

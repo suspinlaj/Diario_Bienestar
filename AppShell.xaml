@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="DiarioBienestar.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:DiarioBienestar"
+    Title="DiarioBienestar"
+    FlyoutWidth="200"
+    Shell.FlyoutBackgroundColor="{StaticResource rojito}">
+
+
+
+    <ShellContent
+        Title="Inicio"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+    <ShellContent
+        Title="Registro Diario"
+        ContentTemplate="{DataTemplate local:Registro}"
+        Route="RegistroDiario" />
+
+    <ShellContent
+        Title="Estadisticas"
+        ContentTemplate="{DataTemplate local:Estadisticas}"
+        Route="Estadisticas" />
+
+    <ShellContent
+        Title="Lista Registros"
+        ContentTemplate="{DataTemplate local:ListaRegistros}"
+        Route="ListaRegistros" />
+
+</Shell>

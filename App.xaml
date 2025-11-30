@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<Application
+    x:Class="DiarioBienestar.App"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:DiarioBienestar">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/Styles/Colors.xaml" />
+                <ResourceDictionary Source="Resources/Styles/Styles.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+
+            <Style x:Key="lblSlider" TargetType="Label">
+                <Setter Property="HorizontalTextAlignment" Value="Center" />
+                <Setter Property="TextColor" Value="{StaticResource negrito}" />
+                <Setter Property="FontSize" Value="30" />
+                <Setter Property="FontFamily" Value="titulos" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+            <Style x:Key="btnCaritas" TargetType="Button">
+                <Setter Property="HeightRequest" Value="30" />
+                <Setter Property="WidthRequest" Value="40" />
+                <Setter Property="CornerRadius" Value="10" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="20" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+                <Setter Property="BackgroundColor" Value="{StaticResource verdecito}" />
+            </Style>
+
+            <Style x:Key="lbResumenSemanal" TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource rojito}" />
+                <Setter Property="FontSize" Value="30" />
+                <Setter Property="FontFamily" Value="letra" />
+                <Setter Property="FontAttributes" Value="Bold" />
+
+            </Style>
+
+            <Style x:Key="lbResumenSemanal2" TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource negrito}" />
+                <Setter Property="FontSize" Value="30" />
+                <Setter Property="FontFamily" Value="letra" />
+                <Setter Property="FontAttributes" Value="Bold" />
+
+            </Style>
+            <Style TargetType="Label">
+                <Setter Property="TextColor" Value="{StaticResource blanquito}" />
+                <Setter Property="FontFamily" Value="titulos" />
+
+            </Style>
+
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

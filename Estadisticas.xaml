@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DiarioBienestar.Estadisticas"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Estadisticas"
+    BackgroundColor="{StaticResource blanquito}"
+    Shell.BackgroundColor="{StaticResource rojito}"
+    Shell.TitleColor="#FDF5E6">
+
+    <Grid>
+
+        <Image
+            Aspect="AspectFill"
+            Opacity="0.4"
+            Source="fondo.jpg" />
+
+        <StackLayout Margin="40,30,0,0" Spacing="20">
+
+            <Label
+                FontAttributes="Bold"
+                FontFamily="titulos"
+                FontSize="40"
+                Text="Resumen Semanal"
+                TextColor="{StaticResource rojito}" />
+
+
+            <Border
+                x:Name="border"
+                Margin="20,0,40,0"
+                HeightRequest="180"
+                Stroke="{StaticResource rojito}"
+                StrokeShape="RoundRectangle 15"
+                StrokeThickness="4"
+                VerticalOptions="Center">
+
+                <VerticalStackLayout Spacing="10">
+
+                    <!--  Promedio Actividad Física  -->
+                    <HorizontalStackLayout>
+                        <Label
+                            Padding="20,25,0,0"
+                            Style="{StaticResource lbResumenSemanal}"
+                            Text="Promedio Actividad Física: "
+                            TextColor="{StaticResource negrito}" />
+
+                        <Label
+                            x:Name="lblPromedioActividad"
+                            Padding="20,25,0,0"
+                            Style="{StaticResource lbResumenSemanal}" />
+                    </HorizontalStackLayout>
+
+                    <!--  ProgressBar actividad  -->
+                    <ProgressBar
+                        x:Name="progressActividad"
+                        Margin="25,0,25,0"
+                        BackgroundColor="{StaticResource azulito}"
+                        HeightRequest="20"
+                        ProgressColor="{StaticResource negrito}" />
+
+                    <!--  Promedio Energía  -->
+                    <HorizontalStackLayout Spacing="20">
+                        <Label
+                            Padding="20,10,0,0"
+                            Style="{StaticResource lbResumenSemanal}"
+                            Text="Promedio Energía: "
+                            TextColor="{StaticResource negrito}" />
+
+                        <Image x:Name="imgPromedioEnergia" WidthRequest="50" />
+
+                    </HorizontalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+        </StackLayout>
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,81 @@
+﻿<ContentPage
+    x:Class="DiarioBienestar.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#FDF5E6"
+    Shell.BackgroundColor="{StaticResource rojito}"
+    Shell.TitleColor="#FDF5E6">
+
+
+    <Grid>
+
+        <Grid HeightRequest="650" WidthRequest="900">
+
+            <Image Aspect="Fill" Source="fondoportada.png" />
+
+            <AbsoluteLayout>
+
+
+                <Label
+                    AbsoluteLayout.LayoutBounds="0.08, 0.35, 0.5, 0.1"
+                    AbsoluteLayout.LayoutFlags="All"
+                    FontAttributes="Bold"
+                    FontFamily="titulos"
+                    FontSize="40"
+                    HorizontalTextAlignment="Center"
+                    Rotation="-4"
+                    Text="Bienvenido"
+                    TextColor="{StaticResource negrito}" />
+
+                <Label
+                    x:Name="NombreUsuario"
+                    AbsoluteLayout.LayoutBounds="0.08, 0.47, 0.5, 0.1"
+                    AbsoluteLayout.LayoutFlags="All"
+                    FontAttributes="Bold"
+                    FontFamily="escritura"
+                    FontSize="30"
+                    HorizontalTextAlignment="Center"
+                    Rotation="-4"
+                    Text=""
+                    TextColor="{StaticResource rojito}" />
+
+                <StackLayout AbsoluteLayout.LayoutBounds="0.78, 0.30, 0.30, 0.25" AbsoluteLayout.LayoutFlags="All">
+
+                    <Label
+                        Margin="10"
+                        AbsoluteLayout.LayoutFlags="All"
+                        FontAttributes="Bold"
+                        FontFamily="titulos"
+                        FontSize="30"
+                        HorizontalTextAlignment="Center"
+                        Text="Instrucciones"
+                        TextColor="{StaticResource rojito}" />
+
+                    <Label
+                        AbsoluteLayout.LayoutFlags="All"
+                        FontAttributes="Bold"
+                        FontFamily="letra"
+                        FontSize="30"
+                        HorizontalTextAlignment="Center"
+                        Text="Registra cómo te sientes&#10;y tus actividades diarias&#10;para mejorar tu bienestar"
+                        TextColor="{StaticResource negrito}" />
+                </StackLayout>
+
+
+                <StackLayout AbsoluteLayout.LayoutBounds="0.79, 0.88, 0.30, 0.25" AbsoluteLayout.LayoutFlags="All">
+
+                    <Label
+                        x:Name="FraseMotivadora"
+                        AbsoluteLayout.LayoutFlags="All"
+                        FontAttributes="Bold"
+                        FontFamily="escritura"
+                        FontSize="18"
+                        HorizontalTextAlignment="Center"
+                        Text="¡Tú puedes con todo!"
+                        TextColor="#81578b" />
+                </StackLayout>
+
+            </AbsoluteLayout>
+        </Grid>
+    </Grid>
+</ContentPage>
